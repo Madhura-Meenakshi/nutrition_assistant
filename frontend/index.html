@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <title>AI Nutrition Assistant</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <div class="container">
+    <h1>Smart Nutrition Assistant</h1>
+    
+    <textarea id="text-input" placeholder="Ask something like 'Give me a meal for weight loss'"></textarea>
+    <button onclick="sendText()">Ask</button>
+    <p id="text-response"></p>
+
+    <hr/>
+
+    <input type="file" id="image-input"/>
+    <button onclick="sendImage()">Upload Image</button>
+    <p id="image-response"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
